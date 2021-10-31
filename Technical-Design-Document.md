@@ -4,8 +4,7 @@
 
 ***
 ## **Content version history**
-![table](https://drive.google.com/file/d/12UpxC3maWRrVd3Pt3lPdGb3Ibaew6kjk/view?usp=sharing)
-![](https://drive.google.com/file/d/12UpxC3maWRrVd3Pt3lPdGb3Ibaew6kjk/view?usp=sharing)
+![table](https://github.com/alyanisaelsa/implementasi-firebase-sederhana/blob/main/Table.png)
 
 [link tabel jika tabel tidak tampil](https://drive.google.com/file/d/12UpxC3maWRrVd3Pt3lPdGb3Ibaew6kjk/view?usp=sharing)
 
@@ -100,7 +99,7 @@ Platform/OS: Android 4.1 API Level 16
 
 RAM: 512 MB
 
-![tabel](https://drive.google.com/file/d/1pw8tCZ945rIi0gEwc-b58WpklUBnSQj3/view?usp=sharing)
+![](https://github.com/alyanisaelsa/implementasi-firebase-sederhana/blob/main/System%20requirements.JPG)
 
 [link jika tabel tidak tampil](https://drive.google.com/file/d/1pw8tCZ945rIi0gEwc-b58WpklUBnSQj3/view)
 
@@ -109,13 +108,13 @@ Game ini akan dibuat dengan menggunakan Unity2D game engine. Game ini menggunaka
 
 
 ## **2.4	File Format**
-![file format](https://drive.google.com/file/d/1Y-N1f_l80G4SciiKxcCM-YRrkSLPozlB/view)
+![](https://github.com/alyanisaelsa/implementasi-firebase-sederhana/blob/main/file%20format.JPG)
 
 [link jika file format tidak tampil](https://drive.google.com/file/d/1Y-N1f_l80G4SciiKxcCM-YRrkSLPozlB/view)
 
 ## **2.5	Technical Code**
 ## **2.5.1	Technical specification**
-![technical code](https://drive.google.com/file/d/1Ycso4SuUHDOJLJG1fNXbWFNgLaxcILIj/view)
+![](https://github.com/alyanisaelsa/implementasi-firebase-sederhana/blob/main/technical%20code.JPG)
 
 [link jika technical code tidak tampil](https://drive.google.com/file/d/1Ycso4SuUHDOJLJG1fNXbWFNgLaxcILIj/view)
 
@@ -196,14 +195,14 @@ Fitur cloud save game menggunakan implementasi 3.7.1 karena mempermudah implemen
 ## **4	Technical Design**
 ## **4.1	Class Diagram**
 
-![class diagram](https://drive.google.com/file/d/1ZRc_qzTpwS16ESE8n7CkXUgcAiCaa78x/view)
+![](https://github.com/alyanisaelsa/implementasi-firebase-sederhana/blob/main/class%20diagram.png)
 
 [link jika diagram tidak tampil](https://drive.google.com/file/d/1ZRc_qzTpwS16ESE8n7CkXUgcAiCaa78x/view)
 
 
 ## **4.2	Activity Diagram**
 
-![Activity Diagram](https://drive.google.com/file/d/1L2M54CktDB6pCScqG3Xe8bBRbHyb9Pb4/view)
+![](https://github.com/alyanisaelsa/implementasi-firebase-sederhana/blob/main/activity%20diagram.png)
 
 [link jika diagram tidak tampil](https://drive.google.com/file/d/1L2M54CktDB6pCScqG3Xe8bBRbHyb9Pb4/view)
 
