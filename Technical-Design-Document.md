@@ -5,7 +5,7 @@
 ***
 ## **Content version history**
 ![table](https://drive.google.com/file/d/12UpxC3maWRrVd3Pt3lPdGb3Ibaew6kjk/view?usp=sharing)
-
+![](https://drive.google.com/file/d/12UpxC3maWRrVd3Pt3lPdGb3Ibaew6kjk/view?usp=sharing)
 
 [link tabel jika tabel tidak tampil](https://drive.google.com/file/d/12UpxC3maWRrVd3Pt3lPdGb3Ibaew6kjk/view?usp=sharing)
 
